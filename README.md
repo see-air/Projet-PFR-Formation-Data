@@ -133,6 +133,13 @@ Resultats des predictions
 Un grand merci à mes co-équipiers J., E. et B. pour ce joli travail collaboratif.  
 Un grand merci à nos formateurs et toute l’équipe encadrante pour la transmissions de leurs savoirs et d’avoir rendu ce projet possible. 
 
+## Lien
+
+Ce projet a ete deposé et mis en ligne sur git hub a l origine sur le dossier suivant 
+https://github.com/BilalDM2i/pfrgroupe2
+
+
+
 
 
 
